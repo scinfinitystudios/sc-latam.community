@@ -410,3 +410,143 @@ button,a{-webkit-tap-highlight-color:transparent}
   .event-content p{font-size:10px}
   .minecraft-page{padding:34px 14px 58px}
 }
+
+
+/* ===== SC LATAM — portada principal v4 ===== */
+.home-hero{
+  min-height:clamp(440px,49vw,610px)!important;
+  padding:54px 22px 86px!important;
+  align-items:center!important;
+  background:
+    radial-gradient(ellipse at 50% 25%,rgba(46,119,255,.2),transparent 42%),
+    radial-gradient(ellipse at 50% 92%,rgba(30,73,151,.14),transparent 50%),
+    linear-gradient(180deg,#080d18 0%,#070b15 72%,#060914 100%)!important;
+}
+.home-hero::before{
+  opacity:.75;
+  top:43%;
+  color:rgba(104,154,255,.025);
+}
+.home-hero-content{
+  width:min(100%,920px)!important;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  margin-bottom:12px;
+  padding:8px 13px;
+  border:1px solid rgba(105,221,255,.2);
+  border-radius:999px;
+  background:rgba(20,54,100,.22);
+  color:#a9c9e9;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:.16em;
+}
+.hero-eyebrow-dot{
+  width:7px;height:7px;border-radius:50%;
+  background:#69ddff;
+  box-shadow:0 0 12px rgba(105,221,255,.8);
+}
+.home-title{margin:0 auto}
+.mobile-sc-logo{
+  width:min(46vw,570px)!important;
+  max-width:570px!important;
+  margin:-18px auto -10px!important;
+  filter:drop-shadow(0 12px 32px rgba(35,111,255,.22))!important;
+}
+.home-slogan{
+  margin-top:5px!important;
+  font-size:clamp(21px,3vw,34px)!important;
+  line-height:1.25!important;
+  font-weight:900!important;
+  letter-spacing:.075em!important;
+  color:#f3f7ff!important;
+}
+.home-slogan span{color:#69ddff!important}
+.hero-description{
+  max-width:590px;
+  margin:14px auto 0;
+  color:#aab8ce;
+  font-size:clamp(13px,1.3vw,16px);
+  line-height:1.7;
+  text-align:center;
+}
+.hero-actions{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:25px;
+}
+.hero-primary,.hero-secondary{
+  min-height:48px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:15px;
+  padding:0 22px;
+  border-radius:9px;
+  text-decoration:none;
+  font-size:11px;
+  font-weight:900;
+  letter-spacing:.07em;
+  transition:transform .2s,border-color .2s,background .2s,box-shadow .2s;
+}
+.hero-primary{
+  color:#fff;
+  border:1px solid rgba(137,190,255,.35);
+  background:linear-gradient(120deg,#2468e8,#318fe8);
+  box-shadow:0 10px 30px rgba(35,112,245,.23),inset 0 1px rgba(255,255,255,.16);
+}
+.hero-primary span{font-size:17px}
+.hero-secondary{
+  color:#dce8fb;
+  border:1px solid rgba(157,183,225,.22);
+  background:rgba(15,26,46,.58);
+}
+.hero-primary:hover,.hero-secondary:hover{transform:translateY(-2px)}
+.hero-secondary:hover{border-color:rgba(105,221,255,.5);background:rgba(31,65,110,.35)}
+.hero-footnote{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  margin-top:28px;
+  color:#71839f;
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:.14em;
+}
+.hero-footnote i{width:3px;height:3px;border-radius:50%;background:#69ddff}
+@media(max-width:768px){
+  .home-hero{
+    min-height:440px!important;
+    padding:34px 17px 64px!important;
+  }
+  .hero-eyebrow{font-size:8px;letter-spacing:.12em;margin-bottom:5px}
+  .mobile-sc-logo{
+    width:min(69vw,330px)!important;
+    max-width:330px!important;
+    margin:-4px auto 0!important;
+  }
+  .home-slogan{font-size:clamp(19px,5.6vw,25px)!important;margin-top:4px!important;letter-spacing:.045em!important}
+  .hero-description{max-width:340px;margin-top:10px;font-size:12px;line-height:1.55}
+  .hero-actions{width:100%;gap:9px;margin-top:18px}
+  .hero-primary,.hero-secondary{min-height:45px;padding:0 15px;font-size:9px;flex:1 1 145px}
+  .hero-footnote{margin-top:20px;font-size:7px;gap:8px;letter-spacing:.09em}
+}
+@media(max-width:380px){
+  .home-hero{min-height:420px!important;padding-left:13px!important;padding-right:13px!important}
+  .mobile-sc-logo{width:72vw!important}
+  .hero-description{font-size:11px}
+  .hero-footnote{font-size:6px}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-primary,.hero-secondary{transition:none}
+}
